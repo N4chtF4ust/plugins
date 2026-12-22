@@ -1,6 +1,6 @@
 {
   "name": "mla",
-  "version": "3.11.1",
+  "version": "3.11.2",
   "scrapers": [
     {
       "id": "movy",
@@ -472,6 +472,31 @@
       "logo": "https://1hd.one/images/favicon.png?v=13",
       "contentLanguage": [
         "multi"
+      ]
+    },
+    {
+      "id": "reanime",
+      "name": "Reanime",
+      "description": "Anime catalog and episode lookup on reanime.cz with native HLS and MP4 validation. FlixCloud browser-encrypted playlists are currently incompatible with the native player.",
+      "version": "1.0.0",
+      "author": "mla",
+      "supportedTypes": [
+        "anime",
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/reanime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://reanime.cz/favicon-32x32.png",
+      "contentLanguage": [
+        "ja",
+        "en",
+        "zh"
       ]
     }
   ]
