@@ -1,6 +1,6 @@
 {
   "name": "mla",
-  "version": "3.11.3",
+  "version": "3.11.4",
   "scrapers": [
     {
       "id": "movy",
@@ -477,8 +477,8 @@
     {
       "id": "reanime",
       "name": "Reanime",
-      "description": "Anime catalog and episode lookup on reanime.cz with native HLS and MP4 validation and browser playback fallback for FlixCloud encrypted playlists.",
-      "version": "1.0.1",
+      "description": "Anime catalog and episode lookup on reanime.cz with FlixCloud HD-1, HD-2 and H-SUB HLS playback on compatible Android builds, native media validation, audio and subtitle metadata, and desktop browser fallback.",
+      "version": "1.1.0",
       "author": "mla",
       "supportedTypes": [
         "anime",
