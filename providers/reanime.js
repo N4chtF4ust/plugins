@@ -254,6 +254,17 @@ async function getStreams(tmdbId, mediaTypeName, season, episode, extraArgs) {
                 streams.set(stream.url + '|' + stream.quality, stream);
             });
         });
+        // mla Desktop accepts externalUrl and opens it with the system browser.
+        // Use the matched episode page when FlixCloud requires its own player.
+        if (!streams.size && uniqueServers.size) {
+            return [{
+                name: 'Reanime | Browser',
+                title: prefix + ' - Reanime (Browser)',
+                externalUrl: match.page,
+                provider: 'reanime',
+                subtitles: []
+            }];
+        }
         return Array.from(streams.values());
     } catch (_) { return []; }
 }
